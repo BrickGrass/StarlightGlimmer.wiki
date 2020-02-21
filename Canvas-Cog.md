@@ -1,7 +1,7 @@
 The commands in this cog revolve around fetching and interpreting information from pixelcanvas.io or manipulating images.
 
 ## Diff
-`g!diff <template_name> (-e|--errors) (-s|--snapshot) (-f|--faction) (-z|--zoom)` or `g!diff <x_coordinate> <y_coordinate> (-e|--errors) (-s|--snapshot) (-z|--zoom) <attachment>`
+`g!diff <template_name> (-e|--errors) (-s|--snapshot) (-f|--faction) (-z|--zoom)` or `g!diff <x_coordinate> <y_coordinate> (-e|--errors) (-s|--snapshot) (-z|--zoom)` + An attachment 
 
 Aliases: `d`
 
@@ -26,20 +26,20 @@ All of these arguments are non-positional, which means you can use them in any o
 ### Examples:
 
 ## Preview
-`g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom) <attachment>`
+`g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An Attachment
 
 Aliases: `p`
 
 ## Quantize
-`g!quantize <attachment>` or `g!quantize (-f) <template_name>`
+`g!quantize` + An Attachment or `g!quantize (-f) <template_name>`
 
 Aliases: `q`
 
 ## Dither
-`g!dither <canvas> <-b|-y|-fs> (threshold) (order) <attachment>`
+`g!dither <canvas> <-b|-y|-fs> (threshold) (order)` + An Attachment
 
 ## Gridify
-`g!gridify (-c) (zoom) <attachment>` or `g!gridify (-f) (-c) <template_name> (zoom)`
+`g!gridify (-c) (zoom)` + An Attachment or `g!gridify (-f) (-c) <template_name> (zoom)`
 
 Aliases: `g`
 
