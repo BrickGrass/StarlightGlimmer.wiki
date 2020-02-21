@@ -24,7 +24,7 @@ Welcome to the StarlightGlimmer wiki! Here's a quick cheatsheet of frequently us
 
 For more in depth information on each of the cogs in this bot, go to their respective pages:
 * Animotes Cog
-* Canvas Cog
+* [Canvas Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog)
 * Configuration Cog
 * Faction Cog
 * General Cog
