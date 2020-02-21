@@ -5,6 +5,24 @@ The commands in this cog revolve around fetching and interpreting information fr
 
 Aliases: `d`
 
+Diff checks the completion status of a template on canvas.
+
+You can check a template either by registering it as a template [(see `g!t add`)](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add) and then using the template's name, or by providing the coordinates of the top leftmost pixel of the template and attaching it's image.
+
+Images must be in PNG format. Error pixels will be marked in red. Pixels that do not match the canvas palette ('bad color') will be marked in blue [(see g!help quantize)](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize). You cannot zoom an image to contain more than 4 million pixels.
+
+The following optional arguments are available:
+
+`-e` or `--errors` - Sends the specific coordinates of 10 error pixels. I then monitor these pixels for 5 minutes and remove any from the list that are fixed, replacing them with other damage if there are more than 10 errors.
+
+`-s` or `--snapshot` - Sends a snapshot of a template. All correct pixels will be the colour they are on your template and all other pixels will be transparent. You can use these images to track what you have finished on a template.
+
+`-f` or `--faction` - Searches for the faction name that you provide and tries to find the template you specify in that faction.
+
+`-z` or `--zoom` - Zooms in the diff by the factor you provide.
+
+All of these arguments are non-positional, which means you can use them in any order as long as they are after the required arguments (template_name or x_coord+y_coord) 
+
 ## Preview
 `g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom) <attachment>`
 
