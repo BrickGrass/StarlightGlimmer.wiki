@@ -11,7 +11,7 @@ You can check a template either by registering it as a template ([see `g!t add`]
 
 Images must be in PNG format. Error pixels will be marked in red. Pixels that do not match the canvas palette ('bad color') will be marked in blue ([see `g!quantize`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize)). You cannot zoom an image to contain more than 4 million pixels.
 
-### The following optional arguments are available:
+### Optional arguments:
 
 `-e` or `--errors` - Sends the specific coordinates of 10 error pixels. I then monitor these pixels for 5 minutes and remove any from the list that are fixed, replacing them with other damage if there are more than 10 errors.
 
@@ -21,7 +21,9 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 
 `-z` or `--zoom` - Zooms in the diff by the factor you provide.
 
-All of these arguments are non-positional, which means you can use them in any order as long as they are after the required arguments (template_name or x_coord+y_coord) 
+All of these arguments are non-positional, which means you can use them in any order as long as they are after the required arguments (template_name or x_coord+y_coord)
+
+### Examples:
 
 ## Preview
 `g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom) <attachment>`
