@@ -14,6 +14,7 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 ### Optional arguments:
 
 `-e` or `--errors` - Sends the specific coordinates of 10 error pixels. I then monitor these pixels for 5 minutes and remove any from the list that are fixed, replacing them with other damage if there are more than 10 errors.
+![](https://i.imgur.com/8ezD5ma.png)
 
 `-s` or `--snapshot` - Sends a snapshot of a template. All correct pixels will be the colour they are on your template and all other pixels will be transparent. You can use these images to track what you have finished on a template.
 
