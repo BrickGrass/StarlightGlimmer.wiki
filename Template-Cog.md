@@ -21,12 +21,6 @@ This command lists the templates of all public factions.
 
 Aliases: `u`
 
-## Template Check
-`g!template check`
-
-## Template Check All
-`g!template check all (-e|--error)`
-
 ## Template Info
 `g!template info <name> (-r) (-f)`
 
