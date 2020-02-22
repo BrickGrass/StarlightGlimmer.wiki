@@ -37,6 +37,12 @@ Aliases: `p`
 
 Aliases: `q`
 
+
+## Check
+`g!check (-p|--page) (-a|--all) (-e|--onlyErrors)`
+
+Aliases: `c`
+
 ## Dither
 `g!dither <canvas> <-b|-y|-fs> (threshold) (order)` + An Attachment
 
