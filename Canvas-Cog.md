@@ -43,7 +43,7 @@ Diffing the same template by registering it first using the [`g!template add`](h
 
 You can use all of the arguments but `-f` with the coords + image method:
 
-![](https://i.imgur.com/utLtom2.png)
+![](https://i.imgur.com/TVFumlJ.png)
 
 ## Preview
 `g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An attachment
