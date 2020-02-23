@@ -37,7 +37,7 @@ Diffing a template using an image and coordinates:
 
 ![](https://i.imgur.com/NrETsYH.png)
 
-Diffing the same template by registering it first using the `g!template add` command and then using it's name:
+Diffing the same template by registering it first using the [`g!template add`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add) command and then using it's name:
 
 ![](https://i.imgur.com/4trT6DF.png)
 
@@ -46,7 +46,7 @@ You can use all of the arguments but `-f` with the coords + image method:
 ![](https://i.imgur.com/utLtom2.png)
 
 ## Preview
-`g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An Attachment
+`g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An attachment
 
 Aliases: `p`
 
@@ -55,17 +55,16 @@ Aliases: `p`
 
 Aliases: `q`
 
-
 ## Check
 `g!check (-p|--page) (-a|--all) (-e|--onlyErrors)`
 
 Aliases: `c`
 
 ## Dither
-`g!dither <canvas> <-b|-y|-fs> (threshold) (order)` + An Attachment
+`g!dither <canvas> <-b|-y|-fs> (threshold) (order)` + An attachment
 
 ## Gridify
-`g!gridify (-c) (zoom)` + An Attachment or `g!gridify (-f) (-c) <template_name> (zoom)`
+`g!gridify (-c) (zoom)` + An attachment or `g!gridify (-f) (-c) <template_name> (zoom)`
 
 Aliases: `g`
 
