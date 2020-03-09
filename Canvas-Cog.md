@@ -31,7 +31,11 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 
 `-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only pixels damaged to the colors you list here are shown. Colors are represented using numbers from 0-paletteLength.
 
+![](https://i.imgur.com/dd9sHU6.png)
+
 `-ec` or `--excludeColors` - Filters the results of the `-e` argument, so that pixels damaged to the colors you list here are not shown. Colors are represented using numbers from 0-paletteLength.
+
+![](https://i.imgur.com/ok8lNKL.png)
 
 All of these arguments are non-positional, which means you can use them in any order as long as they are after the required arguments (template_name or x_coord+y_coord)
 
