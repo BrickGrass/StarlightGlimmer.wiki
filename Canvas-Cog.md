@@ -1,7 +1,7 @@
 The commands in this cog revolve around fetching and interpreting information from pixelcanvas.io or manipulating images.
 
 ## Diff
-`g!diff <template_name> (-e|--errors) (-s|--snapshot) (-f|--faction) (-z|--zoom)` or `g!diff <x_coordinate> <y_coordinate> (-e|--errors) (-s|--snapshot) (-z|--zoom)` + An attachment 
+`g!diff <template_name> (-e|--errors) (-s|--snapshot) (-f|--faction) (-z|--zoom) (-oc|--onlyColors) (-ec|--excludeColors)` or `g!diff <x_coordinate> <y_coordinate> (-e|--errors) (-s|--snapshot) (-z|--zoom) (-oc|--onlyColors) (-ec|--excludeColors)` + An attachment 
 
 Aliases: `d`
 
@@ -28,6 +28,10 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 `-z` or `--zoom` - Zooms in the diff by the factor you provide.
 
 ![](https://i.imgur.com/z5bFc80.png)
+
+`-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only pixels damaged to the colors you list here are shown. Colors are represented using numbers from 0-paletteLength.
+
+`-ec` or `--excludeColors` - Filters the results of the `-e` argument, so that pixels damaged to the colors you list here are not shown. Colors are represented using numbers from 0-paletteLength.
 
 All of these arguments are non-positional, which means you can use them in any order as long as they are after the required arguments (template_name or x_coord+y_coord)
 
