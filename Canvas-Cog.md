@@ -1,7 +1,9 @@
 The commands in this cog revolve around fetching and interpreting information from pixelcanvas.io or manipulating images.
 
 ## Diff
-`g!diff <template_name> (-e|--errors) (-s|--snapshot) (-f|--faction) (-z|--zoom) (-oc|--onlyColors) (-ec|--excludeColors)` or `g!diff <x_coordinate> <y_coordinate> (-e|--errors) (-s|--snapshot) (-z|--zoom) (-oc|--onlyColors) (-ec|--excludeColors)` + An attachment 
+`g!diff <template_name> (-e|--errors) (-s|--snapshot) (-f|--faction) (-z|--zoom) (-t|--excludeTarget) (-oc|--onlyColors) (-ec|--excludeColors)` 
+
+or `g!diff <x_coordinate> <y_coordinate> (-e|--errors) (-s|--snapshot) (-z|--zoom) (-t|--excludeTarget) (-oc|--onlyColors) (-ec|--excludeColors)` + An attachment 
 
 Aliases: `d`
 
@@ -29,15 +31,15 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 
 ![](https://i.imgur.com/z5bFc80.png)
 
-`-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only pixels damaged to the colors you list here are shown. Colors are represented using numbers from 0-paletteLength.
+`-t` or `--excludeTarget` - Used with `-oc` or `ec` to filter the results of `-e`. This flag toggles between filtering based on what color a pixel is damaged to and what color the pixel should be. The default is the color the pixel is damaged to.
+
+`-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only target pixels of the colors you list here are shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-ec` is being used.
 
 ![](https://i.imgur.com/dd9sHU6.png)
 
-`-ec` or `--excludeColors` - Filters the results of the `-e` argument, so that pixels damaged to the colors you list here are not shown. Colors are represented using numbers from 0-paletteLength.
+`-ec` or `--excludeColors` - Filters the results of the `-e` argument, so that target pixels of the colors you list here are not shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-oc` is being used.
 
 ![](https://i.imgur.com/ok8lNKL.png)
-
-All of these arguments are non-positional, which means you can use them in any order as long as they are after the required arguments (template_name or x_coord+y_coord)
 
 ### Examples:
 
@@ -54,37 +56,93 @@ You can use all of the arguments but `-f` with the coords + image method:
 ![](https://i.imgur.com/TVFumlJ.png)
 
 ## Preview
-`g!preview (-t) (-f) <template_name> (zoom)` or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An attachment
+`g!preview <template_name> (-t|--templateRegion) (-f|--faction) (-z|--zoom)` 
+
+or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An attachment
 
 Aliases: `p`
 
+Preview captures an image of the canvas centered at a given coordinate or template ([see `g!t add`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add).) When capturing from coordinates the image will be 240x400 px by default. Previews of templates will by default be the exact size of the template itself.
+
+### Optional arguments:
+
+`-t` or `--templateRegion` - Captures a preview that is 240x400 px centered on the template provided.
+
+`-f` or `--faction` - Searches for the faction name that you provide and tries to find the template you specify in that faction.
+
+`-z` or `--zoom` - Zooms the preview by the factor you provide. Maximum zoom is 16. Minimum zoom is -8. You cannot zoom an image to contain more than 4 million pixels. The image has one pixel for each pixel on canvas as long as the zoom factor is 1 or less.
+
 ## Quantize
-`g!quantize` + An Attachment or `g!quantize (-f) <template_name>`
+`g!quantize <template_name> (-f|--faction) (-z|--zoom)`
+
+or `g!quantize (-z|--zoom)` + An Attachment
 
 Aliases: `q`
 
+Converts images to canvas colors. *Not* recommended unless your image is already close to the colors needed and just needs slight fixing, as you will get funny looking results, try the [`g!dither`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#dither) command instead.
+
+### Optional arguments:
+
+`-f` or `--faction` - Searches for the faction name that you provide and tries to find the template you specify in that faction.
+
+`-z` or `--zoom` - Zooms in the image by the factor you provide.
+
 ## Check
-`g!check (-p|--page) (-a|--all) (-e|--onlyErrors)`
+`g!check (-e|--onlyErrors) (-f|--faction) (-s|--sort)`
 
 Aliases: `c`
+
+Checks all of the templates of a faction at once, and produces a report on their completion status. By default it will check the guild you are currently in. If you have more than 25 or so templates, this can be a bit spammy if you don't utilise the `-e` option to filter a bit.
+
+### Optional Arguments:
+
+`-e` or `--onlyErrors` - Filters the results and only shows templates with errors.
+
+`-f` or `--faction` - Searches for the faction name provided and tries to check it's templates.
+
+`-s` or `--sort` - Select how the results are sorted, default is by template name, a-z. Options:
+* name_az - sort by name from a to z.
+* name_za - sort by name from z to a.
+* errors_az - sort by number of errors from low to high.
+* errors_za - sort by number of errors from high to low.
+* percent_az - sort by percentage completion from low to high.
+* percent_za - sort by percentage completion from high to low.
 
 ## Dither
 `g!dither <canvas> <-b|-y|-fs> (threshold) (order)` + An attachment
 
 ## Gridify
-`g!gridify (-c) (zoom)` + An attachment or `g!gridify (-f) (-c) <template_name> (zoom)`
+`g!gridify <template_name> (-f|--faction) (-c|--color) (-z|--zoom)`
+
+or `g!gridify (-c|--color) (-z|--zoom)` + An attachment
 
 Aliases: `g`
 
+Gridify adds a grid to a template, which is useful as a reference when placing on a large piece.
+
+### Optional Arguments:
+
+`-f` or `--faction` - Searches for the faction name that you provide and tries to find the template you specify in that faction.
+
+`-c` or `--color` - Uses the hexadecimal color value you provide for the grid lines of the final image.
+
+`-z` or `--zoom` - Zooms in the image by the factor you provide. You cannot zoom an image to contain more than 4 million pixels.
+
 ## Ditherchart
 `g!ditherchart (canvas)`
+
+Gets a chart of canvas colors dithered together.
 
 ## Repeat
 `g!repeat`
 
 Aliases: `r`
 
+Repeats the last used canvas command. Only works for g!diff and g!preview. The bot will search the last 50 messages in whatever channel you use repeat in for a diff or preview to repeat, and will fail if it cannot find one. It will also fail if you do not give it the `read message history` permission, as it will not be able to look for commands to repeat without it.
+
 ## Online
-`g!online`
+`g!online (canvas)`
 
 Aliases: `o`
+
+Shows how many players are currently online on a given pixel site.
