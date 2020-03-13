@@ -31,13 +31,13 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 
 ![](https://i.imgur.com/z5bFc80.png)
 
-`-t` or `--excludeTarget` - Used with `-oc` or `ec` to filter the results of `-e`. This flag toggles between filtering based on what color a pixel is damaged to and what color the pixel should be. The default is the color the pixel is damaged to.
+`-t` or `--excludeTarget` - Used with `-oc` or `-ec` to filter the results of `-e`. The **current** color is the color that is currently on canvas, the **target** color is the color that the template says should be there. This argument decides what the two filtering arguments look at to determine filtering. If you include this argument the bot will look at the **target** color, if you do not the bot will look at the **current** color.
 
-`-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only target pixels of the colors you list here are shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-ec` is being used.
+`-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only pixels of the colors you list here are shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-ec` is being used.
 
 ![](https://i.imgur.com/dd9sHU6.png)
 
-`-ec` or `--excludeColors` - Filters the results of the `-e` argument, so that target pixels of the colors you list here are not shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-oc` is being used.
+`-ec` or `--excludeColors` - Filters the results of the `-e` argument, so that pixels of the colors you list here are not shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-oc` is being used.
 
 ![](https://i.imgur.com/ok8lNKL.png)
 
