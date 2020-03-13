@@ -33,6 +33,8 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 
 `-t` or `--excludeTarget` - Used with `-oc` or `-ec` to filter the results of `-e`. The **current** color is the color that is currently on canvas, the **target** color is the color that the template says should be there. This argument decides what the two filtering arguments look at to determine filtering. If you include this argument the bot will look at the **target** color, if you do not the bot will look at the **current** color.
 
+![](https://i.imgur.com/eqOW6pd.png)
+
 `-oc` or `--onlyColors` - Filters the results of the `-e` argument, so that only pixels of the colors you list here are shown. Colors are represented using numbers from 0 - palette length. Cannot be used while `-ec` is being used.
 
 ![](https://i.imgur.com/dd9sHU6.png)
