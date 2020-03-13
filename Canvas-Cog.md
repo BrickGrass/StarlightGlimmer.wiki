@@ -57,6 +57,14 @@ You can use all of the arguments but `-f` with the coords + image method:
 
 ![](https://i.imgur.com/TVFumlJ.png)
 
+Here I first use just `-e` to show the full error list. Then I filter using `--excludeColors 0` to remove all pixels that are damaged to white from the list. Then I filter using `--excludeColors --excludeTarget` to remove all pixels that the template says should be yellow from the list.
+
+![](https://i.imgur.com/HpzIcHw.png)
+
+Here I first use just `-e` to show the full error list. Then I filter using `--onlyColors 8` to only keep pixels that are damaged to yellow on the list. Then I filter using `--onlyColors 8 6` to only keep pixels that are damaged to yellow *or* orange on the list.
+
+![](https://i.imgur.com/Uzsr2Zr.png)
+
 ## Preview
 `g!preview <template_name> (-t|--templateRegion) (-f|--faction) (-z|--zoom)` 
 
