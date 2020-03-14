@@ -78,9 +78,21 @@ Preview captures an image of the canvas centered at a given coordinate or templa
 
 `-t` or `--templateRegion` - Captures a preview that is 240x400 px centered on the template provided, instead of being the dimensions of the template.
 
+![](https://i.imgur.com/8FVVSqh.png)
+
 `-f` or `--faction` - Searches for the faction name that you provide and tries to find the template you specify in that faction.
 
+![](https://i.imgur.com/yPy0W6v.png)
+
 `-z` or `--zoom` - Zooms the preview by the factor you provide. Maximum zoom is 16. Minimum zoom is -8. You cannot zoom an image to contain more than 4 million pixels. The image has one pixel for each pixel on canvas as long as the zoom factor is 1 or less.
+
+![](https://i.imgur.com/83Gmclg.png)
+
+### Examples:
+
+Doing a preview with coordinates, here I am capturing centered at (-2294, 600). No zoom was specified, so it defaulted to 1, which means the image is 240 by 400 px. This image could be used to create a template, as each pixel in it is equivalent to one pixel on canvas, and the colours are correct to the palette.
+ 
+![](https://i.imgur.com/451jxYG.png)
 
 ## Quantize
 `g!quantize <template_name> (-f|--faction) (-z|--zoom)`
