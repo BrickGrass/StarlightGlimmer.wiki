@@ -11,7 +11,7 @@ Diff checks the completion status of a template on canvas.
 
 You can check a template either by registering it as a template ([see `g!t add`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add)) and then using the template's name, or by providing the coordinates of the top leftmost pixel of the template and attaching it's image.
 
-Images must be in PNG format. Error pixels will be marked in red. Pixels that do not match the canvas palette ('bad color') will be marked in blue ([see `g!quantize`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize)). 
+Images must be in PNG format. Error pixels will be marked in red. Pixels that do not match the canvas palette ('bad color') will be marked in blue ([see `g!quantize`.](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize))
 
 ### Optional arguments:
 
@@ -72,11 +72,11 @@ or `g!preview <x_coordinate> <y_coordinate> (-t|--templateRegion) (-z|--zoom)` +
 
 Aliases: `p`
 
-Preview captures an image of the canvas centered at a given coordinate or template ([see `g!t add`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add).) When capturing from coordinates the image will be 240x400 px by default. Previews of templates will by default be the exact size of the template itself.
+Preview captures an image of the canvas centered at a given coordinate or template ([see `g!t add`.](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add)) When capturing from coordinates the image will be 240x400 px by default. Previews of templates will by default be the exact size of the template itself.
 
 ### Optional arguments:
 
-`-t` or `--templateRegion` - Captures a preview that is 240x400 px centered on the template provided.
+`-t` or `--templateRegion` - Captures a preview that is 240x400 px centered on the template provided, instead of being the dimensions of the template.
 
 `-f` or `--faction` - Searches for the faction name that you provide and tries to find the template you specify in that faction.
 
@@ -155,4 +155,4 @@ Repeats the last used canvas command. Only works for g!diff and g!preview. The b
 
 Aliases: `o`
 
-Shows how many players are currently online on a given pixel site.
+Shows how many players are currently online on a given pixel site. If a canvas is not provided it will default to the server's default canvas.
