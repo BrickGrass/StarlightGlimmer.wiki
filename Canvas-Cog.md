@@ -68,7 +68,7 @@ Here I first use just `-e` to show the full error list. Then I filter using `--o
 ## Preview
 `g!preview <template_name> (-t|--templateRegion) (-f|--faction) (-z|--zoom)` 
 
-or `g!preview <x_coordinate> <y_coordinate> (zoom)` + An attachment
+or `g!preview <x_coordinate> <y_coordinate> (-t|--templateRegion) (-z|--zoom)` + An attachment
 
 Aliases: `p`
 
