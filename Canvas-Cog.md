@@ -11,7 +11,7 @@ Diff checks the completion status of a template on canvas.
 
 You can check a template either by registering it as a template ([see `g!t add`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#template-add)) and then using the template's name, or by providing the coordinates of the top leftmost pixel of the template and attaching it's image.
 
-Images must be in PNG format. Error pixels will be marked in red. Pixels that do not match the canvas palette ('bad color') will be marked in blue ([see `g!quantize`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize)). You cannot zoom an image to contain more than 4 million pixels.
+Images must be in PNG format. Error pixels will be marked in red. Pixels that do not match the canvas palette ('bad color') will be marked in blue ([see `g!quantize`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize)). 
 
 ### Optional arguments:
 
@@ -27,7 +27,7 @@ Images must be in PNG format. Error pixels will be marked in red. Pixels that do
 
 ![](https://i.imgur.com/rJBwUkt.png)
 
-`-z` or `--zoom` - Zooms in the diff by the factor you provide.
+`-z` or `--zoom` - Zooms in the diff by the factor you provide. You cannot zoom an image to contain more than 4 million pixels.
 
 ![](https://i.imgur.com/z5bFc80.png)
 
