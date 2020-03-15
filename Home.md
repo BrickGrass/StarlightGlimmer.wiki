@@ -5,7 +5,7 @@ For more in depth information on each of the cogs in this bot, go to their respe
 * [Canvas Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog)
 * Configuration Cog
 * Faction Cog
-* General Cog
+* [General Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/General-Cog)
 * [Template Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog)
 
 When documenting command signatures I have used the following rules:
