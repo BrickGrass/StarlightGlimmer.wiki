@@ -131,7 +131,7 @@ Checks all of the templates of a faction at once, and produces a report on their
 * percent_za - sort by percentage completion from high to low.
 
 ## Dither
-`g!dither <canvas> <-b|-y|-fs> (threshold) (order)` + An attachment
+`g!dither (subcommand) (-d|--ditherType) (-t|--threshold) (-o|--order)` + An attachment
 
 ## Gridify
 `g!gridify <template_name> (-f|--faction) (-c|--color) (-z|--zoom)`
