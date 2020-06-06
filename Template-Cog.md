@@ -64,3 +64,32 @@ Get information on a template. By default, only the current faction's templates 
 Aliases: `rm`
 
 Remove a template. This command can only be used if the template being removed was added by you, unless you are a Template Admin, Bot Admin, or have the Administrator permission (see [`g!role`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Configuration-Cog#role)).
+
+## Template Snapshot
+`g!template snapshot (template names)`
+or `g!template snapshot (subcommand)`
+
+Aliases: `s`
+
+Update this guild's snapshots. By default all snapshots will be updated, if you only want to update specific templates, list them at the end of the command. See [`g!diff`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#diff)'s --snapshot argument for what a snapshot is. Templates and their corresponding snapshot templates need to be registered before this command can be used (see [`g!snapshot add`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Template-Cog#snapshot-add)). This command can only be used by Template Admins, Bot Admins or those with the Administrator permission (see [`g!role`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Configuration-Cog#role)).
+
+## Template Snapshot Add
+`g!template snapshot add <base_template_name> <snapshot_template_name>`
+
+Aliases: `a`
+
+Register a template and it's corresponding snapshot. Base is what you want the template to look like, snapshot is what it looks like currently. Both template names you enter need to be templates that exist in my database already.
+
+## Template Snapshot Remove
+`g!template snapshot remove <base_template_name> <snapshot_template_name>`
+
+Aliases: `r`
+
+Remove a snapshot pair from my list. Does not delete the templates themselves.
+
+## Template Snapshot List
+`g!template snapshot list`
+
+Aliases: `l`
+
+List all pairs of templates and snapshot templates for the current faction.
