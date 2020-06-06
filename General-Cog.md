@@ -16,11 +16,24 @@ Gets my invite [link.](https://discordapp.com/oauth2/authorize?client_id=5896067
 ## Ping
 `g!ping`
 
+Find out how horrific the internet is being today! (Calculate the time it takes to send a message.)
+
 ## Suggest
 `g!suggest <suggestion>`
+
+Send the dev a suggestion.
 
 ## Version
 `g!version`
 
+Find out what version I'm currently on.
+
+## Stats
+`g!stats`
+
+Get my current system statistics.
+
 ## Help
-`g!help`
+`g!help (command)`
+
+Use without arguments to get the main menu that lists all top level commands, or with a command to get information on it. Eg: `g!help template` to get help with the `g!template` command.
