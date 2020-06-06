@@ -33,6 +33,11 @@ Find out what version I'm currently on.
 
 Get my current system statistics.
 
+## Quickstart
+`g!quickstart`
+
+Take a quick interactive tour, where I teach you about my main features. Say `cancel` at any time to exit.
+
 ## Help
 `g!help (command)`
 
