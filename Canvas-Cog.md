@@ -133,6 +133,34 @@ Checks all of the templates of a faction at once, and produces a report on their
 ## Dither
 `g!dither (subcommand) (-d|--ditherType) (-t|--threshold) (-o|--order)` + An attachment
 
+The dither command uses dithering to convert an image's colour to a palette. Use it if your image is nowhere near close to the palette you wish it to be in. If your image is already close to the palette you want, consider using the [`g!quantize`](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog#quantize) command instead.
+
+Images must be in PNG or JPEG format. Please be aware that the algorithms other than Bayer dithering can be quite slow, you may need to wait a while.
+
+### Optional Arguments:
+
+`-d` or `--ditherType` - This argument determines the type of dithering that will happen, the default is bayer. Options:
+* `b` or `bayer` (max input image: 1500px by 1500px)
+* `y` or `yliluoma` (max input image: 100px by 100px)
+* `fs` or `floyd-steinberg` (max input image: 100px by 100px)
+
+`-t` or `--threshold` - Change the threshold setting. (Note: only bayer dithering uses this option) Options:
+* 2
+* 4
+* 8
+* 16
+* 32
+* 64
+* 128
+* 256
+* 512
+
+`-o` or `--order` - Change the order setting. Options:
+* 2
+* 4
+* 8
+* 16
+
 ## Gridify
 `g!gridify <template_name> (-f|--faction) (-c|--color) (-z|--zoom)`
 
