@@ -1,6 +1,7 @@
 Welcome to the StarlightGlimmer wiki!
 
 For more in depth information on each of the cogs in this bot, go to their respective pages:
+* [Alerts Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Alerts-Cog)
 * [Animotes Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Animotes-Cog)
 * [Canvas Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Canvas-Cog)
 * [Configuration Cog](https://github.com/BrickGrass/StarlightGlimmer/wiki/Configuration-Cog)
