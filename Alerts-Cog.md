@@ -3,6 +3,10 @@
 
 Use to set the alert channel for a template. With an alert channel set, I will monitor your template constantly and alert for damage in that channel. If you ever want to clear the channel and no longer receive alerts just run the command without a channel mentioned at the end.
 
+Alert messages will appear like so:
+
+![](https://i.imgur.com/W1lhndl.png)
+
 ## Mute
 `g!mute <template_name> (duration)`
 
