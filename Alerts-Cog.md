@@ -5,7 +5,7 @@ Use to set the alert channel for a template. With an alert channel set, I will m
 
 Alert messages will appear like so:
 
-![](https://imgur.com/H5xFOlm)
+![](https://imgur.com/H5xFOlm.png)
 
 ## Mute
 `g!mute <template_name> (duration)`
